@@ -228,6 +228,17 @@
       font-weight: 750;
     }
 
+    .paper-authors {
+      margin: 0 0 4px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .paper-link + .paper-link { margin-inline-start: 16px; }
+    .nav-links a { white-space: nowrap; }
+    .nav-links { min-width: 0; }
+    section[id] { scroll-margin-top: 72px; }
+
     .paper-venue {
       margin: 0 0 12px;
       color: var(--text);
@@ -259,6 +270,7 @@
     }
 
     @media (max-width: 860px) {
+      section[id] { scroll-margin-top: 120px; }
       .nav { flex-wrap: wrap; padding: 16px 0; }
       .nav-links { order: 3; width: 100%; justify-content: flex-start; gap: 24px; overflow-x: auto; }
       .hero { grid-template-columns: 1fr; gap: 32px; padding-top: 48px; }
@@ -274,6 +286,9 @@
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#about" class="active" data-i18n="navAbout">About</a>
         <a href="#papers" data-i18n="navPapers">Papers</a>
+        <a href="#projects" data-i18n="navProjects">Project talks</a>
+        <a href="#patents" data-i18n="navPatents">Patents</a>
+        <a href="#honors" data-i18n="navAwards">Honors</a>
       </nav>
       -->
       <div class="lang-toggle" aria-label="Language toggle">
@@ -311,33 +326,130 @@
         <div class="paper-list">
           <article class="paper-item">
             <h3 class="paper-title-ko" data-i18n="paper0Title">Why Do Models Underperform on Elusive Objects?</h3>
-            <p class="paper-venue" data-i18n="paper0Venue">CSNet 2026</p>
+            <p class="paper-authors" data-i18n="csAuthors">Sohyeon Jang, Nour El Madhoun, Hyunhee Park</p>
+            <p class="paper-venue" data-i18n="csTalk">CSNet 2026 · October 23, 2026 · Presented by Sohyeon Jang, session TS 7</p>
             <p class="paper-desc" data-i18n="paper0Text">To diagnose whether elusive-object detection models rely on background information rather than object-specific cues, we propose an analytical framework that categorizes samples into background-distracting (BD) and background-neutral (BN) groups based on prediction changes following background feature suppression. The results indicate that underperformance in elusive-object detection may be associated not only with the intrinsic visual difficulty of the objects but also with background-dependent responses formed during training, highlighting the need to diagnose and mitigate such dependence to improve model performance.</p>
             <a class="paper-link" href="assets/Why Do Models Underperform on Elusive Objects.pdf" target="_blank" rel="noreferrer">PDF</a>
+            <a class="paper-link" href="https://csnet-conference.org/2026/program/" target="_blank" rel="noreferrer" data-i18n="program">Conference program</a>
           </article>
 
           <article class="paper-item">
             <h3 class="paper-title-ko" data-i18n="paper1TitleKo">특징 혼동도와 시선 편향도 기반 위장 객체 학습 편향 분석</h3>
             <p class="paper-title-en" data-i18n="paper1TitleEn">Learning Bias Analysis in Camouflaged Object Detection via Feature Confusion and Attention Bias</p>
-            <p class="paper-venue" data-i18n="paper1Venue">한국통신학회 하계종합학술발표대회, 2026.06</p>
+            <p class="paper-authors" data-i18n="codAuthors">Sohyeon Jang, Hyunhee Park</p>
+            <p class="paper-venue" data-i18n="summerTalk">KICS Summer Conference · June 18, 2026 · Oral presentation by Sohyeon Jang, 16F-5</p>
             <p class="paper-desc" data-i18n="paper1Text">위장 객체는 배경과 시각적으로 유사해 모델이 객체 고유의 특징보다 배경의 단서에 의존하는 학습 편향이 발생하기 쉽습니다. 본 연구에서는 이를 특징 혼동도와 시선 편향도 두 가지 지표로 정량화하고 학습 편향이 탐지 성능에 미치는 영향을 분석합니다.</p>
             <a class="paper-link" href="assets/특징 혼동도와 시선 편향도 기반 위장 객체 학습 편향 분석.pdf" target="_blank" rel="noreferrer">PDF</a>
+            <a class="paper-link" href="https://conf.kics.or.kr/2026s/downloadProgram?type=program" target="_blank" rel="noreferrer" data-i18n="program">Conference program</a>
           </article>
 
           <article class="paper-item">
             <h3 class="paper-title-ko" data-i18n="paper2TitleKo">입력 이미지 배경 비율에 따른 위장 객체 분류 성능 분석</h3>
             <p class="paper-title-en" data-i18n="paper2TitleEn">Analysis of Camouflaged Object Classification Performance According to Input Image Background Ratio</p>
-            <p class="paper-venue" data-i18n="paper2Venue">JCCI, 2026.04</p>
+            <p class="paper-authors" data-i18n="codAuthors">Sohyeon Jang, Hyunhee Park</p>
+            <p class="paper-venue" data-i18n="jcciSession">JCCI 2026 · April 17, 2026 · Conference program, session REG8, paper 2</p>
             <p class="paper-desc" data-i18n="paper2Text">배경을 제거한 이미지로 학습하면 객체를 더 명확하게 학습할 수 있어 성능이 향상될 것이라 예상했으나 오히려 원본 이미지보다 성능이 저하되는 현상을 관찰했습니다. 이는 위장 객체 학습 시 배경 정보가 중요한 단서로 활용됨을 시사하며 본 연구에서는 입력 이미지의 배경 비율이 분류 성능에 미치는 영향을 실험적으로 분석합니다.</p>
             <a class="paper-link" href="assets/입력 이미지 배경 비율에 따른 위장 객체 분류 성능 분석.pdf" target="_blank" rel="noreferrer">PDF</a>
+            <a class="paper-link" href="https://d2j16w31g89z0j.cloudfront.net/site/jcci2026/JCCI2026_ProgramBook_v9.pdf" target="_blank" rel="noreferrer" data-i18n="program">Conference program</a>
           </article>
 
           <article class="paper-item">
             <h3 class="paper-title-ko" data-i18n="paper3TitleKo">비지도 도메인 적응 기반 위장 객체 분류</h3>
             <p class="paper-title-en" data-i18n="paper3TitleEn">Unsupervised Domain Adaptation for Camouflaged Object Classification</p>
-            <p class="paper-venue" data-i18n="paper3Venue">한국통신학회 동계종합학술발표대회, 2026.02</p>
+            <p class="paper-authors" data-i18n="codAuthors">Sohyeon Jang, Hyunhee Park</p>
+            <p class="paper-venue" data-i18n="winterTalk">KICS Winter Conference · February 5, 2026 · Oral presentation by Sohyeon Jang, 14F-6</p>
             <p class="paper-desc" data-i18n="paper3Text">위장 객체 분류의 레이블 부족 문제를 해결하기 위해, 레이블이 풍부한 일반 객체 데이터셋(LVIS 등)으로 학습한 지식을 레이블이 없는 위장 객체 데이터셋(COD10K)으로 전이하는 교사-학생 기반 비지도 도메인 적응 프레임워크를 제안합니다.</p>
             <a class="paper-link" href="assets/비지도 도메인 적응 기반 위장 객체 분류.pdf" target="_blank" rel="noreferrer">PDF</a>
+            <a class="paper-link" href="https://conf.kics.or.kr/2026w/downloadProgram?type=program" target="_blank" rel="noreferrer" data-i18n="program">Conference program</a>
+          </article>
+
+          <article class="paper-item">
+            <h3 class="paper-title-ko" data-i18n="mrTitle">Development of MR-based AI Companion Contents for Utilizing XR·AI technology in Daily life</h3>
+            <p class="paper-title-en" data-i18n="mrAlt">일상 생활에서의 XR·AI 기술 활용을 위한 MR 기반 인공지능 컴패니언 콘텐츠 개발</p>
+            <p class="paper-authors" data-i18n="mrAuthors">Chaeyun Lim, Sohyeon Jang, Hyunhee Park</p>
+            <p class="paper-venue" data-i18n="mrVenue">KICS Fall Conference · November 2024 · Undergraduate paper</p>
+            <p class="paper-desc" data-i18n="mrText">SMAF (Smart My AI Friend) is a mixed-reality companion for Meta Quest 3. Built with Unity and the Meta XR SDK, it lets users speak to a character and interact with it through hand tracking. A cloud-hosted language model uses the conversation history to generate replies.</p>
+            <a class="paper-link" href="https://d2j16w31g89z0j.cloudfront.net/site/2024f/abs/0546-QFWST.pdf" target="_blank" rel="noreferrer">PDF</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="submitted">
+      <div class="container">
+        <h2 class="section-title" data-i18n="manuscriptsHeading">Manuscripts under review</h2>
+        <div class="paper-list">
+          <article class="paper-item">
+            <h3 class="paper-title-ko" data-i18n="multiTitle">Disocclusion Ratio as Generation Strength for Object-Centric Multi-View Augmentation from a Single Image</h3>
+            <p class="paper-authors" data-i18n="mrAuthors">Chaeyun Lim, Sohyeon Jang, Hyunhee Park</p>
+            <p class="paper-venue" data-i18n="multiVenue">ICT Express · Submitted in 2026 · Under review</p>
+            <p class="paper-desc" data-i18n="multiText">This work studies how much new image content to generate when synthesizing a different view of an object from a single photograph. It uses the fraction of the new view that was hidden in the original image to set the generation strength.</p>
+            <a class="paper-link" href="https://danlab.mju.ac.kr/publications/" target="_blank" rel="noreferrer" data-i18n="labRecord">Lab record</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title" data-i18n="projectsHeading">Project presentations and demos</h2>
+        <div class="paper-list">
+          <article class="paper-item">
+            <h3 class="paper-title-ko" data-i18n="batonTitle">Baton-FL for flying ad hoc networks</h3>
+            <p class="paper-venue" data-i18n="batonVenue">Myongji University · Research project presentation by Sohyeon Jang · June 23, 2026</p>
+            <p class="paper-desc" data-i18n="batonText">I presented how aerial nodes can pass a model along a chain and train it without a fixed aggregation server. The presentation compared communication cost and learning performance in sparse and dense network topologies.</p>
+          </article>
+
+          <article class="paper-item">
+            <h3 class="paper-title-ko" data-i18n="demoTitle">Vehicle-to-dispenser communication for hydrogen fueling</h3>
+            <p class="paper-venue" data-i18n="demoVenue">Industry research project · Software implementation and prototype demo · 2025</p>
+            <p class="paper-desc" data-i18n="demoText">I translated communication requirements into software and demonstrated a fueling message exchange using vehicle and dispenser models, a Raspberry Pi, and NFC. I presented the verification results and wrote the operating manual.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="patents">
+      <div class="container">
+        <h2 class="section-title" data-i18n="patentsHeading">Patent applications</h2>
+        <div class="paper-list">
+          <article class="paper-item">
+            <h3 class="paper-title-ko" data-i18n="difficultyTitle">System and Method for Automatically Measuring Camouflaged-Object Classification Difficulty, and Learning System Using the Same</h3>
+            <p class="paper-venue" data-i18n="difficultyFiling">Korean patent application 10-2026-0085829 · Filed May 12, 2026 · Co-inventor</p>
+            <a class="paper-link" href="https://danlab.mju.ac.kr/patents/" target="_blank" rel="noreferrer" data-i18n="labRecord">Lab record</a>
+          </article>
+
+          <article class="paper-item">
+            <h3 class="paper-title-ko" data-i18n="generationTitle">Apparatus and Method for Camouflage Image Generation Based on Background-Object Feature Separation</h3>
+            <p class="paper-venue" data-i18n="generationFiling">Korean patent application 10-2026-0085828 · Filed May 12, 2026 · Co-inventor</p>
+            <a class="paper-link" href="https://danlab.mju.ac.kr/patents/" target="_blank" rel="noreferrer" data-i18n="labRecord">Lab record</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="honors">
+      <div class="container">
+        <h2 class="section-title" data-i18n="honorsHeading">Honors and research funding</h2>
+        <div class="paper-list">
+          <article class="paper-item">
+            <h3 class="paper-title-ko" data-i18n="grantTitle">Research grant for master’s students in science and engineering</h3>
+            <p class="paper-venue" data-i18n="grantVenue">Ministry of Education and National Research Foundation of Korea · September 2026</p>
+            <a class="paper-link" href="https://www.mju.ac.kr/bbs/mjukr/166/235719/artclView.do" target="_blank" rel="noreferrer" data-i18n="announcement">University announcement</a>
+          </article>
+
+          <article class="paper-item">
+            <h3 class="paper-title-ko" data-i18n="g7Title">Excellence Award, Gyeonggi RISE G7 IC-PBL+</h3>
+            <p class="paper-venue" data-i18n="g7Venue">Team award · July 2026</p>
+            <p class="paper-desc" data-i18n="g7Team">Team members included Sohyeon Jang, Seohyeon Kim, Chaeyun Lim, and Hamin Jang.</p>
+            <a class="paper-link" href="https://danlab.mju.ac.kr/awards/" target="_blank" rel="noreferrer" data-i18n="awardRecord">Award record</a>
+          </article>
+
+          <article class="paper-item">
+            <h3 class="paper-title-ko" data-i18n="smafTitle">Encouragement Award, Metaverse Developer Contest</h3>
+            <p class="paper-venue" data-i18n="smafVenue">K-Digital Challenge · Team ChaeSo · 2024</p>
+            <p class="paper-desc" data-i18n="smafText">Chaeyun Lim and Sohyeon Jang received the award for SMAF (Smart My AI Friend), their mixed-reality AI companion.</p>
+            <a class="paper-link" href="https://metaversedev.kr/contest-award/projects/8e839290-bbee-4259-9136-1a61e55647d1" target="_blank" rel="noreferrer" data-i18n="awardProject">Award project</a>
           </article>
         </div>
       </div>
@@ -349,6 +461,50 @@
   <script>
     const translations = {
       en: {
+        program: "Conference program",
+        labRecord: "Lab record",
+        awardRecord: "Award record",
+        awardProject: "Award project",
+        announcement: "University announcement",
+        navProjects: "Project talks",
+        navPatents: "Patents",
+        navAwards: "Honors",
+        projectsHeading: "Project presentations and demos",
+        patentsHeading: "Patent applications",
+        honorsHeading: "Honors and research funding",
+        manuscriptsHeading: "Manuscripts under review",
+        csAuthors: "Sohyeon Jang, Nour El Madhoun, Hyunhee Park",
+        codAuthors: "Sohyeon Jang, Hyunhee Park",
+        mrAuthors: "Chaeyun Lim, Sohyeon Jang, Hyunhee Park",
+        csTalk: "CSNet 2026 · October 23, 2026 · Presented by Sohyeon Jang, session TS 7",
+        summerTalk: "KICS Summer Conference · June 18, 2026 · Oral presentation by Sohyeon Jang, 16F-5",
+        jcciSession: "JCCI 2026 · April 17, 2026 · Conference program, session REG8, paper 2",
+        winterTalk: "KICS Winter Conference · February 5, 2026 · Oral presentation by Sohyeon Jang, 14F-6",
+        mrTitle: "Development of MR-based AI Companion Contents for Utilizing XR·AI technology in Daily life",
+        mrAlt: "일상 생활에서의 XR·AI 기술 활용을 위한 MR 기반 인공지능 컴패니언 콘텐츠 개발",
+        mrVenue: "KICS Fall Conference · November 2024 · Undergraduate paper",
+        mrText: "SMAF (Smart My AI Friend) is a mixed-reality companion for Meta Quest 3. Built with Unity and the Meta XR SDK, it lets users speak to a character and interact with it through hand tracking. A cloud-hosted language model uses the conversation history to generate replies.",
+        multiTitle: "Disocclusion Ratio as Generation Strength for Object-Centric Multi-View Augmentation from a Single Image",
+        multiVenue: "ICT Express · Submitted in 2026 · Under review",
+        multiText: "This work studies how much new image content to generate when synthesizing a different view of an object from a single photograph. It uses the fraction of the new view that was hidden in the original image to set the generation strength.",
+        batonTitle: "Baton-FL for flying ad hoc networks",
+        batonVenue: "Myongji University · Research project presentation by Sohyeon Jang · June 23, 2026",
+        batonText: "I presented how aerial nodes can pass a model along a chain and train it without a fixed aggregation server. The presentation compared communication cost and learning performance in sparse and dense network topologies.",
+        demoTitle: "Vehicle-to-dispenser communication for hydrogen fueling",
+        demoVenue: "Industry research project · Software implementation and prototype demo · 2025",
+        demoText: "I translated communication requirements into software and demonstrated a fueling message exchange using vehicle and dispenser models, a Raspberry Pi, and NFC. I presented the verification results and wrote the operating manual.",
+        difficultyTitle: "System and Method for Automatically Measuring Camouflaged-Object Classification Difficulty, and Learning System Using the Same",
+        generationTitle: "Apparatus and Method for Camouflage Image Generation Based on Background-Object Feature Separation",
+        difficultyFiling: "Korean patent application 10-2026-0085829 · Filed May 12, 2026 · Co-inventor",
+        generationFiling: "Korean patent application 10-2026-0085828 · Filed May 12, 2026 · Co-inventor",
+        grantTitle: "Research grant for master’s students in science and engineering",
+        grantVenue: "Ministry of Education and National Research Foundation of Korea · September 2026",
+        g7Title: "Excellence Award, Gyeonggi RISE G7 IC-PBL+",
+        g7Venue: "Team award · July 2026",
+        g7Team: "Team members included Sohyeon Jang, Seohyeon Kim, Chaeyun Lim, and Hamin Jang.",
+        smafTitle: "Encouragement Award, Metaverse Developer Contest",
+        smafVenue: "K-Digital Challenge · Team ChaeSo · 2024",
+        smafText: "Chaeyun Lim and Sohyeon Jang received the award for SMAF (Smart My AI Friend), their mixed-reality AI companion.",
         navAbout: "About", navPapers: "Papers",
         aboutMe: "About Me",
         introText: "Hello, I am Sohyeon Jang.\nI am pursuing an M.S. degree in the Department of Artificial Intelligence Convergence at Myongji University, advised by Prof. Hyunhee Park in DAN Lab. I am currently in my second year and expect to graduate in February 2027.",
@@ -357,22 +513,62 @@
         researchIntro: "I am interested in identifying why research progress stagnates and in defining problems more clearly.\nCurrently, I focus on objects that are visually similar to their backgrounds and difficult to detect. I analyze the structural causes of detection failure by examining data characteristics and how models interpret data.\nBased on this, I aim to contribute to improved dataset construction methods and detection model development.",
         papersTitle: "Papers",
         paper0Title: "Why Do Models Underperform on Elusive Objects?",
-        paper0Venue: "CSNet 2026",
         paper0Text: "To diagnose whether elusive-object detection models rely on background information rather than object-specific cues, we propose an analytical framework that categorizes samples into background-distracting (BD) and background-neutral (BN) groups based on prediction changes following background feature suppression. The results indicate that underperformance in elusive-object detection may be associated not only with the intrinsic visual difficulty of the objects but also with background-dependent responses formed during training, highlighting the need to diagnose and mitigate such dependence to improve model performance.",
         paper1TitleKo: "Learning Bias Analysis in Camouflaged Object Detection via Feature Confusion and Attention Bias",
         paper1TitleEn: "특징 혼동도와 시선 편향도 기반 위장 객체 학습 편향 분석",
-        paper1Venue: "KICS Summer Conference, 2026.06",
         paper1Text: "Camouflaged objects are visually similar to their backgrounds, making models prone to learning bias by relying on background cues rather than object-specific features. This study quantifies such bias using feature confusion and attention bias, and analyzes how it affects detection performance.",
         paper2TitleKo: "Analysis of Camouflaged Object Classification Performance According to Input Image Background Ratio",
         paper2TitleEn: "입력 이미지 배경 비율에 따른 위장 객체 분류 성능 분석",
-        paper2Venue: "JCCI, 2026.04",
         paper2Text: "While removing background was expected to help models focus on object features and improve performance, it instead led to a decrease compared to training on original images. This suggests that background information serves as an important cue in camouflaged object learning. This study experimentally analyzes how the background ratio in input images affects classification performance.",
         paper3TitleKo: "Unsupervised Domain Adaptation for Camouflaged Object Classification",
         paper3TitleEn: "비지도 도메인 적응 기반 위장 객체 분류",
-        paper3Venue: "KICS Winter Conference, 2026.02",
         paper3Text: "To address the label scarcity problem in camouflaged object classification, this study proposes a teacher-student unsupervised domain adaptation framework that transfers knowledge learned from label-rich general object datasets, including LVIS, to unlabeled camouflaged object data from COD10K."
       },
       ko: {
+        program: "학회 프로그램",
+        labRecord: "연구실 실적 목록",
+        awardRecord: "수상 기록",
+        awardProject: "수상작 소개",
+        announcement: "명지대학교 선정 공지",
+        navProjects: "과제 발표",
+        navPatents: "특허",
+        navAwards: "수상·연구지원",
+        projectsHeading: "과제 발표 및 시연",
+        patentsHeading: "특허 출원",
+        honorsHeading: "수상 및 연구지원",
+        manuscriptsHeading: "심사 중인 원고",
+        csAuthors: "장소현, Nour El Madhoun, 박현희",
+        codAuthors: "장소현, 박현희",
+        mrAuthors: "임채윤, 장소현, 박현희",
+        csTalk: "CSNet 2026 · 2026년 10월 23일 · 장소현 발표, TS 7 세션",
+        summerTalk: "한국통신학회 하계종합학술발표회 · 2026년 6월 18일 · 장소현 구두 발표, 16F-5",
+        jcciSession: "제36회 통신정보 합동학술대회(JCCI) · 2026년 4월 17일 · 일반논문 세션 REG8 두 번째 논문",
+        winterTalk: "한국통신학회 동계종합학술발표회 · 2026년 2월 5일 · 장소현 구두 발표, 14F-6",
+        mrTitle: "일상 생활에서의 XR·AI 기술 활용을 위한 MR 기반 인공지능 컴패니언 콘텐츠 개발",
+        mrAlt: "Development of MR-based AI Companion Contents for Utilizing XR·AI technology in Daily life",
+        mrVenue: "한국통신학회 추계종합학술발표회 · 2024년 11월 · 학부 논문",
+        mrText: "SMAF(Smart My AI Friend)는 Meta Quest 3에서 AI 캐릭터와 대화하고 손동작으로 상호작용하는 혼합현실 콘텐츠입니다. Unity와 Meta XR SDK로 손 추적과 음성 인터페이스를 구현하고, 클라우드의 언어 모델이 이전 대화를 참고해 답변을 생성하도록 연결했습니다.",
+        multiTitle: "Disocclusion Ratio as Generation Strength for Object-Centric Multi-View Augmentation from a Single Image",
+        multiVenue: "ICT Express · 2026년 투고 · 심사 중",
+        multiText: "객체 사진 한 장으로 다른 시점의 학습 이미지를 만들 때, 원본에서 보이지 않다가 새 시점에서 드러나는 영역에 주목했습니다. 이 영역이 차지하는 비율을 기준으로 이미지 생성 강도를 조절하는 방법을 연구했습니다.",
+        batonTitle: "비행 애드혹 네트워크에서의 분산 연합학습, Baton-FL",
+        batonVenue: "명지대학교 지산학연구프로젝트1 · 장소현 발표 · 2026년 6월 23일",
+        batonText: "무인기들이 고정된 집계 서버 없이 모델을 순차적으로 전달하며 학습하는 과정을 발표했습니다. 노드가 성기게 연결된 환경과 촘촘하게 연결된 환경에서 통신 비용과 학습 성능을 비교했습니다.",
+        demoTitle: "수소차와 충전기 간 양방향 통신 시연",
+        demoVenue: "산학협력 연구과제 · 소프트웨어 구현 및 시제품 시연 · 2025년",
+        demoText: "충전 통신 표준의 요구사항을 소프트웨어로 구현하고, 차량·충전기 모형과 라즈베리 파이, NFC를 이용해 메시지가 오가는 과정을 시연했습니다. 동작 검증 결과를 발표하고 소프트웨어 사용 매뉴얼을 작성했습니다.",
+        difficultyTitle: "위장 객체 분류 난이도 자동 측정 시스템 및 방법 및 이들을 이용한 학습 시스템",
+        generationTitle: "배경-객체 특징 분리 기반 위장 이미지 생성 장치 및 방법",
+        difficultyFiling: "대한민국 특허출원 10-2026-0085829 · 2026년 5월 12일 출원 · 공동발명",
+        generationFiling: "대한민국 특허출원 10-2026-0085828 · 2026년 5월 12일 출원 · 공동발명",
+        grantTitle: "이공분야 석사과정생 연구장려금 선정",
+        grantVenue: "교육부·한국연구재단 · 2026년 9월",
+        g7Title: "경기 RISE G7 IC-PBL+ 우수상",
+        g7Venue: "팀 수상 · 2026년 7월",
+        g7Team: "김서현·임채윤·장소현·장하민 공동 수상.",
+        smafTitle: "메타버스 개발자 경진대회 성인부 장려상",
+        smafVenue: "K-디지털 챌린지 · 채소(ChaeSo) 팀 · 2024년",
+        smafText: "임채윤·장소현이 혼합현실 AI 컴패니언 SMAF(Smart My AI Friend)로 수상했습니다.",
         navAbout: "소개", navPapers: "논문",
         aboutMe: "About Me",
         introText: "안녕하세요 장소현입니다.\n저는 명지대학교 인공지능융합학과 DAN Lab에서 박현희 교수님의 지도 아래 석사과정을 진행하고 있습니다. 현재 3학기차이며 2027년 2월 졸업을 예정하고 있습니다.",
@@ -381,19 +577,15 @@
         researchIntro: "저는 컴퓨터 비전 모델의 실패 원인을 구조적으로 분석하고 관찰된 현상을 측정 가능한 연구 문제로 구체화해 실질적인 개선으로 연결하는 연구자입니다.\n현재 위장 객체 탐지를 중심으로 데이터 특성, 모델의 내부 표현과 예측 반응을 함께 분석하며 데이터·학습 과정에서 형성된 편향이 탐지 실패에 미치는 영향을 구분해 진단하고 있습니다.\n이러한 진단을 바탕으로 데이터 편향과 모델의 취약성을 조기에 식별하고, 데이터 구성과 학습 전략을 개선하여 다양한 실제 환경에서도 안정적으로 동작하는 비전 시스템 개발에 기여하고자 합니다.",
         papersTitle: "Papers",
         paper0Title: "Why Do Models Underperform on Elusive Objects?",
-        paper0Venue: "CSNet 2026",
         paper0Text: "위장 객체 탐지 모델이 객체 고유의 단서보다 배경 정보에 의존하는지를 진단하기 위해 배경 특징 억제에 따른 예측 변화를 기준으로 샘플을 배경 방해(BD)와 배경 중립(BN) 그룹으로 구분하는 분석 프레임워크를 제안합니다. 분석 결과는 위장 객체 탐지의 성능 저하가 객체 자체의 시각적 난이도뿐 아니라 학습 과정에서 형성된 배경 의존적 반응과도 관련될 수 있음을 보여주며 모델 개선을 위해 이러한 의존성을 진단하고 완화하는 접근이 필요함을 시사합니다.",
         paper1TitleKo: "특징 혼동도와 시선 편향도 기반 위장 객체 학습 편향 분석",
         paper1TitleEn: "Learning Bias Analysis in Camouflaged Object Detection via Feature Confusion and Attention Bias",
-        paper1Venue: "한국통신학회 하계종합학술발표대회, 2026.06",
         paper1Text: "위장 객체는 배경과 시각적으로 유사해 모델이 객체 고유의 특징보다 배경의 단서에 의존하는 학습 편향이 발생하기 쉽습니다. 본 연구에서는 이를 특징 혼동도와 시선 편향도 두 가지 지표로 정량화하고 학습 편향이 탐지 성능에 미치는 영향을 분석합니다.",
         paper2TitleKo: "입력 이미지 배경 비율에 따른 위장 객체 분류 성능 분석",
         paper2TitleEn: "Analysis of Camouflaged Object Classification Performance According to Input Image Background Ratio",
-        paper2Venue: "JCCI, 2026.04",
         paper2Text: "배경을 제거한 이미지로 학습하면 객체를 더 명확하게 학습할 수 있어 성능이 향상될 것이라 예상했으나 오히려 원본 이미지보다 성능이 저하되는 현상을 관찰했습니다. 이는 위장 객체 학습 시 배경 정보가 중요한 단서로 활용됨을 시사하며 본 연구에서는 입력 이미지의 배경 비율이 분류 성능에 미치는 영향을 실험적으로 분석합니다.",
         paper3TitleKo: "비지도 도메인 적응 기반 위장 객체 분류",
         paper3TitleEn: "Unsupervised Domain Adaptation for Camouflaged Object Classification",
-        paper3Venue: "한국통신학회 동계종합학술발표대회, 2026.02",
         paper3Text: "위장 객체 분류의 레이블 부족 문제를 해결하기 위해, 레이블이 풍부한 일반 객체 데이터셋(LVIS 등)으로 학습한 지식을 레이블이 없는 위장 객체 데이터셋(COD10K)으로 전이하는 교사-학생 기반 비지도 도메인 적응 프레임워크를 제안합니다."
       }
     };
